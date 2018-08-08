@@ -1,6 +1,6 @@
 Docs are currently being worked on. These are the planned documentation sections
 
-1. Phase Lifecycle - _In Progress_
+1. [Phase Lifecycle](https://github.com/charleszipp/phase/wiki/Phase-Lifecycle) - _In Progress_
 2. Commands
 3. Queries
 4. Aggregates
